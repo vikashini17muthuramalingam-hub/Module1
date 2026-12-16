@@ -13,16 +13,15 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 ```py
-a=0==True
-b=False==False 
-c=True+True
-d=False+9
-print("a is",a)
-print("b is",b)
-print("c:",c)
-print("d:",d)
+a=int(input())
+if a%2==0:
+    print("EVEN")
+else:
+    print("ODD")
 ```
 ## Output
-<img width="337" height="230" alt="image" src="https://github.com/user-attachments/assets/f6d799a2-91be-421b-be64-a5d6b56a6619" />
+<img width="237" height="177" alt="image" src="https://github.com/user-attachments/assets/8b860266-ebdc-4b3f-84c2-b0b52b1333be" />
+<img width="276" height="173" alt="image" src="https://github.com/user-attachments/assets/4303552e-c3e9-4cc2-8b00-ef8fb1a0fad6" />
+
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions involving `True` and `False`.
